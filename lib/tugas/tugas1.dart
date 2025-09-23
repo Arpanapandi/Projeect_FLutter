@@ -28,7 +28,7 @@ class tugaslayout extends StatelessWidget {
             Container(
               padding: EdgeInsets.symmetric(vertical: 40),
               child: Row(
-                mainAxisAlignment: MainAxisAlignment.center,
+                mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
                   Container(
                     padding: EdgeInsets.symmetric(vertical: 18, horizontal: 25),
@@ -36,7 +36,7 @@ class tugaslayout extends StatelessWidget {
                     width: 220,
                     decoration: BoxDecoration(
                       borderRadius: BorderRadius.all(Radius.circular(15)),
-                      color: const Color.fromARGB(255, 85, 105, 255),
+                      color: const Color.fromARGB(255, 106, 123, 254),
                     ),
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
@@ -83,10 +83,10 @@ class tugaslayout extends StatelessWidget {
                             vertical: 5,
                           ),
                           height: 30,
-                          width: 150,
+                          width: 200,
                           decoration: BoxDecoration(
                             borderRadius: BorderRadius.all(Radius.circular(15)),
-                            color: const Color.fromARGB(255, 79, 97, 236),
+                            color: const Color.fromARGB(255, 180, 187, 239),
                           ),
                           child: Text(
                             "+ 10% since last month",
@@ -128,8 +128,8 @@ class tugaslayout extends StatelessWidget {
                                   ),
                                   color: const Color.fromARGB(
                                     255,
-                                    85,
-                                    105,
+                                    148,
+                                    161,
                                     255,
                                   ),
                                 ),
@@ -194,8 +194,8 @@ class tugaslayout extends StatelessWidget {
                                         ),
                                         color: const Color.fromARGB(
                                           255,
-                                          85,
-                                          105,
+                                          148,
+                                          161,
                                           255,
                                         ),
                                       ),
@@ -249,9 +249,9 @@ class tugaslayout extends StatelessWidget {
                                         ),
                                         color: const Color.fromARGB(
                                           255,
-                                          221,
-                                          220,
-                                          255,
+                                          180,
+                                          187,
+                                          239,
                                         ),
                                       ),
                                       child: Text("mobile app"),
@@ -268,13 +268,13 @@ class tugaslayout extends StatelessWidget {
                                       width: 80,
                                       decoration: BoxDecoration(
                                         borderRadius: BorderRadius.all(
-                                          Radius.circular(15),
+                                          Radius.circular(20),
                                         ),
                                         color: const Color.fromARGB(
                                           255,
-                                          221,
-                                          220,
-                                          255,
+                                          180,
+                                          187,
+                                          239,
                                         ),
                                       ),
                                       child: Text("branding"),
