@@ -7,6 +7,7 @@ import 'package:flutter_application_1/latihan/kolom.dart';
 import 'package:flutter_application_1/latihan/latihan_layout.dart';
 import 'package:flutter_application_1/latihan/stak.dart';
 import 'package:flutter_application_1/latihan/teks.dart';
+import 'package:flutter_application_1/tugas/quiz.dart';
 import 'package:flutter_application_1/tugas/tugas1.dart';
 import 'package:flutter_application_1/tugas/tugas2.dart';
 
@@ -19,6 +20,6 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(home: Tugas2());
+    return MaterialApp(home: Quiz());
   }
 }
